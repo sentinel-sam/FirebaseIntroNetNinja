@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Firebase Project Net Ninja</h1>
+    <form class="add">
+        <label for="name">Name:</label>
+        <input type="text" name="name" required>
+        <label for="vendor">Vendor:</label>
+        <input type="text" name="vendor" required>
+        <button>Add New Food</button>
+    </form>
+
+    <form class="delete" style="margin-top: 20px;">
+        <label for="id">Document ID:</label>
+        <input type="text" name="id" required>
+        <button>Delete Food</button>
+    </form>
+
+    <form class="update" style="margin-top: 20px;">
+        <label for="id">Document ID:</label>
+        <input type="text" name="id" required>
+        <button>Update Food</button>
+    </form>
+
+    <h1>Firebase Auth: Sign Up</h1>
+    <form class="signup" style="margin-top: 20px;">
+        <label for="email">Email:</label>
+        <input type="email" name="email" required>
+        <label for="password">Password:</label>
+        <input type="password" name="password" required>
+        <button style="margin: 10px;">Sign Up</button>
+    </form>
+
+    <h1>Firebase Auth: Log In & Log Out</h1>
+    <form class="login" style="margin-top: 20px;">
+        <label for="emailL">Email:</label>
+        <input type="email" name="emailL" required>
+        <label for="passwordL">Password:</label>
+        <input type="password" name="passwordL" required>
+        <button style="margin: 10px;">Log In</button>
+    </form>
+    
+    <button class="logout" style="margin: 10px;">Log Out</button>
+
+    <button class="unsubscribe" style="margin: 10px;">Unsubscribe</button>
+
+    
+    <script type="module" src="index.js"></script>
+</body>
+</html>

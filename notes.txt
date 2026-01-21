@@ -1,0 +1,49 @@
+Firebase = Backend as a Service => Database, Hosting, Authentication, File Storage
+So devs can focus on the frontend
+
+npm i firebase
+import { initializeApp } from ‘firebase/app’
+initializeApp(config)
+
+=>config is copied from the firebase website of the app being built
+
+Enable database in the firebase
+
+
+MongoDB Atlas:
+Type: Managed MongoDB (NoSQL Document Database)
+
+Approach: "Database-first" - Start with a database, add services as needed
+
+Flexibility: More control over database structure and queries
+
+Best for: Developers who want MongoDB's power with managed infrastructure
+
+Firebase:
+Type: BaaS (Backend-as-a-Service) platform
+
+Approach: "App-first" - Integrated solution for app development
+
+Simplicity: Opinionated, integrated services
+
+Best for: Rapid prototyping and apps needing many built-in features
+
+CLIENT SIDE VS SERVER
+Client code: Public, static, optimized, cached, deployed to CDNs
+
+Server code: Private, dynamic, secure, stateful, deployed to servers/containers
+
+Secrets: Never in client code, always in server environment variables
+
+Access: Clients access servers via APIs, never direct database access
+
+Scale: Clients scale with CDNs, servers scale with load balancers/containers
+
+
+Step by Step
+
+Create firebase project online 
+
+NoSql - SQL
+Collections => Tables
+Document (can have diff structure)=> Record
